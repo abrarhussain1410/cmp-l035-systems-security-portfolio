@@ -1,0 +1,20 @@
+apparmor module is loaded.
+8 profiles are loaded.
+8 profiles are in enforce mode.
+   /usr/lib/NetworkManager/nm-dhcp-client.action
+   /usr/lib/NetworkManager/nm-dhcp-helper
+   /usr/lib/connman/scripts/dhclient-script
+   /usr/lib/snapd/snap-confine
+   /{,usr/}sbin/dhclient
+   lsb_release
+   nvidia_modprobe
+   nvidia_modprobe//kmod
+0 profiles are in complain mode.
+0 profiles are in kill mode.
+0 profiles are in unconfined mode.
+0 processes have profiles defined.
+0 processes are in enforce mode.
+0 processes are in complain mode.
+0 processes are unconfined but have a profile defined.
+0 processes are in mixed mode.
+0 processes are in kill mode.
