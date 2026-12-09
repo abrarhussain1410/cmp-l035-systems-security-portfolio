@@ -1,0 +1,15 @@
+# /etc/ssh/sshd_config (Week 2 hardened configuration)
+PermitRootLogin no
+MaxAuthTries 3
+PubkeyAuthentication yes
+PasswordAuthentication no
+KbdInteractiveAuthentication yes
+UsePAM yes
+X11Forwarding no
+AllowUsers newadmin
+ClientAliveInterval 300
+ClientAliveCountMax 2
+Include /etc/ssh/sshd_config.d/*.conf
+PrintMotd no
+AcceptEnv LANG LC_*
+Subsystem sftp /usr/lib/openssh/sftp-server
